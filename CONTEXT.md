@@ -130,8 +130,18 @@ None currently.
 4. Set up database (NeonDB)
 5. Begin feature development
 
+## Documentation
+
+### Available Documentation Files
+- **README.md**: Quick start guide and basic information
+- **CONTEXT.md** (this file): Project state, architecture, and development context
+- **FEATURES.md**: Comprehensive feature documentation and roadmap
+- **CLAUDE.md**: Claude Code guidelines and development standards
+- **.env.example**: Environment variable template
+
 ## Notes
 - Project follows Next.js Pro 2025 standards
 - All ESLint rules enforced
 - TypeScript strict mode enabled
 - No Turbopack in production builds for maximum compatibility
+- See FEATURES.md for detailed feature documentation and roadmap
